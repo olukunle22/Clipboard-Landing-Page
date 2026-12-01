@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Clipboard Landing Page</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Bai Jamjuree', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="text-gray-500 overflow-x-hidden">
+
+  <!-- HERO SECTION -->
+  <!-- Mobile: bg-header-mobile.png | Desktop (768px+): header.png -->
+  <header class="text-center px-6 pt-16 md:pt-28 pb-16 md:pb-24 bg-[url('images/bg-header-mobile.png')] md:bg-[url('images/header.png')] bg-no-repeat bg-top bg-contain">
+
+    <img src="images/logo.svg" alt="Clipboard logo" class="w-12 h-12 md:w-16 md:h-16 mx-auto mb-10 md:mb-12">
+
+    <h1 class="text-3xl md:text-5xl lg:text-6xl font-semibold text-gray-700 mb-5 md:mb-6 max-w-4xl mx-auto leading-tight">
+      A history of everything you copy
+    </h1>
+
+    <p class="max-w-xl md:max-w-2xl mx-auto leading-7 text-base md:text-lg mb-8 md:mb-10">
+      Clipboard allows you to track and organize everything you copy.
+      Instantly access your clipboard on all your devices.
+    </p>
+
+    <!-- Buttons: stacked & full width on mobile, side by side on desktop -->
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-5">
+
+      <a href="#"
+        class="w-full max-w-xs sm:w-auto text-center bg-teal-500 text-white px-10 py-4 rounded-full shadow-lg hover:bg-teal-400 transition">
+        Download for iOS
+      </a>
+
+      <a href="#"
+        class="w-full max-w-xs sm:w-auto text-center bg-indigo-500 text-white px-10 py-4 rounded-full shadow-lg hover:bg-indigo-400 transition">
+        Download for Mac
+      </a>
+
+    </div>
+  </header>
+
+
+  <!-- TRACK SECTION -->
+  <section class="pb-16 md:pb-28 text-center">
+
+    <div class="px-6">
+      <h2 class="text-2xl md:text-4xl font-semibold text-gray-700 mb-5 md:mb-6">
+        Keep track of your snippets
+      </h2>
+
+      <p class="max-w-xl md:max-w-2xl mx-auto leading-7 mb-12 md:mb-20">
+        Clipboard instantly stores any item you copy in the cloud,
+        meaning you can access your snippets immediately on all your devices.
+        Our Mac and iOS apps will help you organize everything.
+      </p>
+    </div>
+
+    <!-- Mobile: image on top, features below (centered)
+         Desktop: image flush to the LEFT edge of the page, features on the right (left-aligned) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-0 items-center">
+
+      <div class="px-6 md:px-0">
+        <img src="images/image-computer.png"
+          alt="Computer mockup"
+          class="w-full max-w-sm md:max-w-none mx-auto md:mx-0">
+      </div>
+
+      <div class="px-6 md:pl-12 lg:pl-24 md:pr-6 space-y-10 md:space-y-12 max-w-md md:max-w-lg mx-auto md:mx-0 text-center md:text-left">
+
+        <div>
+          <h3 class="text-xl font-semibold text-gray-700 mb-3">
+            Quick Search
+          </h3>
+          <p class="leading-7">
+            Quickly search your snippets by content, category,
+            web address, application and more.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold text-gray-700 mb-3">
+            iCloud Sync
+          </h3>
+          <p class="leading-7">
+            Instantly saves and syncs your snippets across all your devices.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold text-gray-700 mb-3">
+            Complete History
+          </h3>
+          <p class="leading-7">
+            Retrieve any snippet from the first moment you started using the app.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ACCESS ANYWHERE -->
+  <section class="px-6 pb-16 md:pb-28 text-center">
+
+    <h2 class="text-2xl md:text-4xl font-semibold text-gray-700 mb-5 md:mb-6">
+      Access Clipboard anywhere
+    </h2>
+
+    <p class="max-w-xl md:max-w-2xl mx-auto leading-7 mb-12 md:mb-16">
+      Whether you're on the go, or at your computer,
+      you can access all your Clipboard snippets in a few simple clicks.
+    </p>
+
+    <img src="images/image-devices.png"
+      alt="Mobile and tablet mockup"
+      loading="lazy"
+      class="w-full max-w-md md:max-w-3xl lg:max-w-4xl mx-auto">
+
+  </section>
+
+
+  <!-- WORKFLOW -->
+  <section class="px-6 pb-16 md:pb-28 text-center">
+
+    <h2 class="text-2xl md:text-4xl font-semibold text-gray-700 mb-4 md:mb-5">
+      Supercharge your workflow
+    </h2>
+
+    <p class="mb-12 md:mb-16">
+      We've got the tools to boost your productivity.
+    </p>
+
+    <!-- Mobile: 1 column | Desktop: 3 columns -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10 lg:gap-14 max-w-6xl mx-auto">
+
+      <div class="max-w-sm mx-auto">
+        <img src="images/icon-blacklist.svg" alt="Blacklist icon" class="h-10 mx-auto mb-6 md:mb-8">
+
+        <h3 class="text-xl font-semibold text-gray-700 mb-3 md:mb-4">
+          Create Blacklists
+        </h3>
+
+        <p class="leading-7">
+          Ensure sensitive information never makes its way into your clipboard history.
+        </p>
+      </div>
+
+      <div class="max-w-sm mx-auto">
+        <img src="images/icon-text.svg" alt="Plain text icon" class="h-10 mx-auto mb-6 md:mb-8">
+
+        <h3 class="text-xl font-semibold text-gray-700 mb-3 md:mb-4">
+          Plain text snippets
+        </h3>
+
+        <p class="leading-7">
+          Remove unwanted formatting from copied text for a consistent look.
+        </p>
+      </div>
+
+      <div class="max-w-sm mx-auto">
+        <img src="images/icon-preview.svg" alt="Preview icon" class="h-10 mx-auto mb-6 md:mb-8">
+
+        <h3 class="text-xl font-semibold text-gray-700 mb-3 md:mb-4">
+          Sneak preview
+        </h3>
+
+        <p class="leading-7">
+          Quick preview of all snippets on your Clipboard for easy access.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- COMPANY LOGOS -->
+  <!-- Mobile: stacked | Desktop: one row -->
+  <section class="px-6 pb-16 md:pb-28">
+
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row flex-wrap justify-center items-center gap-10 md:gap-x-16 lg:gap-x-20 opacity-60">
+
+      <img src="images/logo-google.png" alt="Google" loading="lazy" class="h-8 md:h-10 w-auto">
+      <img src="images/logo-ibm.png" alt="IBM" loading="lazy" class="h-8 md:h-10 w-auto">
+      <img src="images/logo-microsoft.png" alt="Microsoft" loading="lazy" class="h-6 md:h-8 w-auto">
+      <img src="images/logo-hp.png" alt="Hewlett Packard Enterprise" loading="lazy" class="h-8 md:h-10 w-auto">
+      <img src="images/logo-vector-graphics.png" alt="Vector Graphics" loading="lazy" class="h-6 md:h-8 w-auto">
+
+    </div>
+  </section>
+
+
+  <!-- DOWNLOAD CTA -->
+  <section class="px-6 pb-16 md:pb-28 text-center">
+
+    <h2 class="text-2xl md:text-4xl font-semibold text-gray-700 mb-5 md:mb-6">
+      Clipboard for iOS and Mac OS
+    </h2>
+
+    <p class="max-w-xl md:max-w-2xl mx-auto leading-7 mb-8 md:mb-10">
+      Available for free on the App Store. Download for Mac or iOS
+      and start organizing your snippets today.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-5">
+
+      <a href="#"
+        class="w-full max-w-xs sm:w-auto text-center bg-teal-500 text-white px-10 py-4 rounded-full shadow-lg hover:bg-teal-400 transition">
+        Download for iOS
+      </a>
+
+      <a href="#"
+        class="w-full max-w-xs sm:w-auto text-center bg-indigo-500 text-white px-10 py-4 rounded-full shadow-lg hover:bg-indigo-400 transition">
+        Download for Mac
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <!-- Mobile: stacked & centered | Desktop: logo | links | socials in one row -->
+  <footer class="bg-gray-100 px-6 py-12 md:py-14">
+
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-12">
+
+      <img src="images/logo.svg" alt="Clipboard logo" class="w-12 h-12">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:grid-rows-2 md:grid-flow-col gap-x-16 lg:gap-x-20 gap-y-5 md:gap-y-4 text-center md:text-left">
+
+        <a href="#" class="hover:text-teal-500 transition">FAQs</a>
+        <a href="#" class="hover:text-teal-500 transition">Contact Us</a>
+        <a href="#" class="hover:text-teal-500 transition">Privacy Policy</a>
+        <a href="#" class="hover:text-teal-500 transition">Press Kit</a>
+        <a href="#" class="hover:text-teal-500 transition">Install Guide</a>
+
+      </div>
+
+      <div class="flex items-center gap-7">
+        <a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" class="w-6 h-5"></a>
+        <a href="#" aria-label="Twitter"><img src="images/icon-twitter.svg" alt="" class="w-6 h-5"></a>
+        <a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="" class="w-6 h-6"></a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
